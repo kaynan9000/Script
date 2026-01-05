@@ -1,10 +1,3 @@
---[[ 
-  PAINEL INTEGRADO EM LUA (HITBOX, ESP, FLY)
-  Comandos: 
-  - Clique e arraste o título para mover o painel.
-  - Pressione a tecla 'V' para ocultar/mostrar o menu.
-]]
-
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UIS = game:GetService("UserInputService")
